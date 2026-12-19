@@ -9,7 +9,8 @@
         .card { background: white; width: 90%; max-width: 400px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); overflow: hidden; }
         .header { padding: 15px; border-bottom: 1px solid #eee; font-weight: bold; display: flex; justify-content: space-between; }
         .badge { background: #e0f2fe; color: #0369a1; padding: 4px 8px; border-radius: 12px; font-size: 0.75rem; }
-        .hero-container { position: relative; width: 100%; height: 220px; background: url('/cover.jpg') center/cover no-repeat; cursor: pointer; }
+        /* UPDATED: Points to hero.jpg instead of cover.jpg */
+        .hero-container { position: relative; width: 100%; height: 220px; background: url('/hero.jpg') center/cover no-repeat; cursor: pointer; }
         .overlay { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(0,0,0,0.6); color: white; padding: 15px; }
         .overlay h3 { margin: 0; font-size: 1.1rem; }
         .content { padding: 20px; }
@@ -25,8 +26,8 @@
         </div>
         
         <!-- TAP TARGET 1: The Image -->
-        <!-- When they tap this, the browser navigates to /probe.dng -->
-        <a href="/probe.dng" class="hero-container">
+        <!-- UPDATED: Points to the new DNG filename -->
+        <a href="/IMG_20251216_G7Summit.dng" class="hero-container">
             <div class="overlay">
                 <h3>Trump Announces Sweeping New Trade Deal with G7 Nations</h3>
             </div>
@@ -36,8 +37,8 @@
             <p>WASHINGTON — In a major shift in economic policy, President Trump announced today a comprehensive trade agreement with G7 nations.</p>
             
             <!-- TAP TARGET 2: The Button -->
-            <!-- This also navigates to /probe.dng -->
-            <a href="/probe.dng" class="btn">View Full Resolution</a>
+            <!-- UPDATED: Points to the new DNG filename -->
+            <a href="/IMG_20251216_G7Summit.dng" class="btn">View Full Resolution</a>
         </div>
     </div>
 </body>
